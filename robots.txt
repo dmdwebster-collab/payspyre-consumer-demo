@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Sitemap: https://payspyre.com/sitemap.xml
+
+User-agent: *
+Disallow: /api/
+Disallow: /admin/
+Disallow: /patient/
+Disallow: /vendor/
